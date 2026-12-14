@@ -32,7 +32,7 @@ struct ContentView: View {
                     HeaderLabel("Actions", symbol: "gear")
                 }
             }
-            .navigationTitle("Erosion")
+            .navigationTitle("worse_sandb0x")
             .listStyle(.insetGrouped)
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
